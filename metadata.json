@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Resort & Sanctuary",
+  "description": "An ultra-luxury oceanfront sanctuary offering bespoke suites, Michelin-starred gastronomy, holistic spa wellness, and interactive virtual resort exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
